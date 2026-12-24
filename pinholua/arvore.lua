@@ -1,0 +1,2 @@
+natal.arvore()
+io.read()

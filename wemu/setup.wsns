@@ -1,0 +1,42 @@
+# Script WSNS para criar todas as pastas base do ambiente Wemu
+echo A iniciar criacao da estrutura de pastas do Wemu...
+
+# Pastas principais da raiz e /wsns
+mkdir /
+mkdir /wsns
+mkdir /wsns/bin
+mkdir /wsns/boot
+mkdir /wsns/etc
+mkdir /wsns/home
+mkdir /wsns/lib
+mkdir /wsns/mnt
+mkdir /wsns/opt
+mkdir /wsns/proc
+mkdir /wsns/run
+mkdir /wsns/sbin
+mkdir /wsns/tmp
+mkdir /wsns/usr
+mkdir /wsns/usr/bin
+mkdir /wsns/usr/include
+mkdir /wsns/usr/lib
+mkdir /wsns/usr/share
+mkdir /wsns/var
+mkdir /wsns/var/log
+mkdir /wsns/var/cache
+mkdir /wsns/var/spool
+
+# Subpastas de utilizador e projetos Pinhosoft
+mkdir /wsns/home/pinhosoft
+mkdir /wsns/home/pinhosoft/scripts
+mkdir /wsns/home/pinhosoft/builds
+mkdir /wsns/home/pinhosoft/logs
+
+# Ficheiros de configuracao e registo inicial
+write /wsns/etc/wsns.conf "shell=wsns\nemulation_mode=strict\nmax_jobs=32\nhost_lookup=true"
+write /wsns/etc/autorun.config ""
+write /wsns/var/log/boot.log "Estrutura de pastas WSNS criada com sucesso."
+
+# Verificacao final
+ls /wsns
+ls /wsns/home/pinhosoft
+echo Estrutura Wemu criada com sucesso.

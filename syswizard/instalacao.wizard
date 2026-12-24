@@ -1,0 +1,10 @@
+﻿# Configuracao do Setup Wizard
+APP=Janouelas Tools & OS Kit
+DIR={DOCS}\JanouelasKit
+
+# STEP|1/0|Titulo|Tipo|Alvo|Extra
+STEP|1|Criar pasta principal|MKDIR|{DIR}| 
+STEP|1|Criar pasta de scripts|MKDIR|{DIR}\scripts| 
+STEP|1|Gerar ficheiro de configuracao|WRITE|{DIR}\config.ini|[Janouelas]\nversao=1.0\nmodo=padrao
+STEP|0|Criar atalho de notas no Ambiente de Trabalho|WRITE|{DESKTOP}\NotaJanouelas.txt|Criado pelo Setup Wizard do Janouelas Kit.
+STEP|0|Registar variavel JANOUELAS_HOME|ENV|JANOUELAS_HOME|{DIR}

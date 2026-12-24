@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Access To Code",
+  "version": "1.0",
+  "description": "Da te uma janela para dar codigo como se fosses uma extension",
+  "action": {
+    "default_title": "Abrir o Access To Code"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "abrir-super-janela": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Abre o Access To Code"
+    }
+  }
+}
